@@ -1,2 +1,2 @@
-# Freee開発wiki
-Welcome to the Freee wiki!
+# 当wikiの目的
+解決した問題や忘れがちな情報を書き溜めておく備忘録です。
